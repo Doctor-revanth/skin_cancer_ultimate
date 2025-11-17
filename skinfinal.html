@@ -1,0 +1,1267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SKIN CANCER - MADE EASY</title>
+  <style>
+    :root{
+      --accent:#0b7285;
+      --accent-2:#11a397;
+      --bg:#fff;
+      --muted:#586169;
+      --card:#f7fafc;
+      --border:#e6edf0;
+      --radius:12px;
+      --pad:18px;
+      --text:#133a24;
+      --heading:#0a5666;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    body{background: #f4f7f8; color:var(--text); margin:0; padding:28px;}
+    .container{max-width:1100px; margin:0 auto;}
+    .header{background:var(--card); border:1px solid var(--border); padding:22px; border-radius:var(--radius); margin-bottom:20px;}
+    h1{color:var(--heading); margin:0 0 6px; font-size:28px;text-align:center;}
+    h2{color:var(--section-title); margin:0 0 6px; font-size:28px;text-align:center;}
+    p.subtitle{margin: 1px;; color:var(--accent-2); font-size:21px;text-align:center; font-weight:600;}
+    .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin:20px 0;}
+    .nav-btn{background:var(--card); border:1px solid var(--border); padding:14px; border-radius:10px; cursor:pointer; text-align:center; font-weight:600; color:var(--text);}
+    .nav-btn:hover{background:#e8f7fb;}
+    .section{display:none;}
+    .section.active{display:block;}
+    .back{display:inline-block; margin-bottom:12px; background:#fff; border:1px solid var(--border); padding:8px 12px; border-radius:8px; cursor:pointer;}
+    .section-title{font-size:20px; color:var(--accent); margin:8px 0 14px; font-weight:700; border-bottom:2px solid #dfeff2; padding-bottom:10px;}
+    .accordion{background:#fff; border:1px solid var(--border); border-radius:10px; overflow:hidden; margin-bottom:12px;}
+    .accordion-header{padding:12px 16px; cursor:pointer; display:flex; justify-content:space-between; align-items:center; font-weight:700;}
+    .accordion-body{padding:14px; border-top:1px solid var(--border);}
+    .accordion:hover{background:#e8f7fb;}
+    ul.points{margin:8px 0 12px 18px;}
+    table{width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--border); border-radius:8px; overflow:hidden; margin:12px 0;}
+    th, td{padding:12px 14px; text-align:left; border-bottom:1px solid var(--border);}
+    th{background:#f1fbfc; color:var(--accent); font-weight:700;}
+    tr:last-child td{border-bottom:none;}
+    .two-col{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+    @media (max-width:820px){ .two-col{grid-template-columns:1fr;} .grid{grid-template-columns:1fr;} }
+            /* Footer */
+        .footer {
+            background-color: var(--color-surface);
+            border-top: 1px solid var(--color-border);
+            padding: var(--space-24) var(--space-32);
+            text-align: center;
+         }
+
+        .footer p {
+            font-size: var(--font-size-sm);
+            color: var(--color-text-secondary);
+            margin-bottom: var(--space-8);
+        }     
+
+        .footer p:last-child {
+            margin-bottom: 0;
+        }  
+
+        .footer a {
+            color: var(--color-primary);
+            text-decoration: none;
+        }
+
+         .footer a:hover {
+            text-decoration: underline;
+        }
+    .note{font-size:13px;color:var(--muted); margin-top:6px;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>SKIN CANCER - MADE EASY</h1>
+      <p class="subtitle"> <stong>RadOnc Dr REVANTH M KHANDKE</stong></p>
+    </div>
+
+    <!-- Main nav -->
+    <div id="mainNav" class="grid">
+      <button class="nav-btn" onclick="showSection('anatomy')">ANATOMY</button>
+      <button class="nav-btn" onclick="showSection('lymphatics')">LYMPHATICS</button>
+      <button class="nav-btn" onclick="showSection('pathology')">PATHOLOGY</button>
+      <button class="nav-btn" onclick="showSection('patterns')">PATTERNS OF SPREAD</button>
+      <button class="nav-btn" onclick="showSection('clinical')">CLINICAL PICTURE</button>
+      <button class="nav-btn" onclick="showSection('imaging')">DIAGNOSTIC IMAGING</button>
+      <button class="nav-btn" onclick="showSection('tnm')">AJCC 2018 TNM & STAGING</button>
+      <button class="nav-btn" onclick="showSection('treatment')">SELECTION OF TREATMENT MODALITY</button>
+      <button class="nav-btn" onclick="showSection('management')">MANAGEMENT</button>
+      <button class="nav-btn" onclick="showSection('trials')">TRIALS</button>
+    </div>
+
+    <!-- ANATOMY -->
+    <div id="anatomy" class="section">
+      <button class="back" onclick="showMain()">← Back</button>
+      <h2 class="section-title">ANATOMY</h2>
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Epidermis</span><span>▾</span></div>
+        <div class="accordion-body">
+          <ul class="points">
+            <li>The epidermis is thinner in the face than in most portions of the body, measuring approximately 0.04 mm.</li>
+            <li>No consistent change in the thickness of the epidermis occurs with increasing age, and no difference in skin thickness exists between men and women.</li>
+            <li>The layers of the epidermis from superficial to deep are:</li>
+            <ul>
+              <li>Stratum corneum</li>
+              <li>Stratum lucidum</li>
+              <li>Stratum granulosum</li>
+              <li>Stratum spinosum</li>
+              <li>Stratum basale</li>
+            </ul>
+            <li>It is important to know these layers to understand the origin and behavior of a particular type of skin cancer.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Dermis & Subcutaneous Tissue</span><span>▾</span></div>
+        <div class="accordion-body">
+          <ul class="points">
+            <li>The dermis contains blood and lymphatic vessels, adnexa, hair follicles, sweat glands, and sebaceous glands.</li>
+            <li>Dermis thickness: ~1 to 2 mm; the dermis of the eyelid is thinner, ≤0.6 mm.</li>
+            <li>Beneath the dermis lies subcutaneous tissue containing fat and superficial fascia.</li>
+            <li>No distinct transition occurs from the dermis to the subcutaneous layer.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- LYMPHATICS -->
+    <div id="lymphatics" class="section">
+      <button class="back" onclick="showMain()">← Back</button>
+      <h2 class="section-title">LYMPHATICS</h2>
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Overview</span><span>▾</span></div>
+        <div class="accordion-body">
+          <ul class="points">
+            <li>No lymphatics exist in the epidermis.</li>
+            <li>A superficial capillary lymphatic plexus lies in the dermis and is without valves.</li>
+            <li>The deep lymphatic trunks in the dermis and subcutaneous tissues have valves.</li>
+            <li>Density of capillary lymphatics is about the same in all areas except the sole of the foot and palm of the hand where it is denser.</li>
+            <li>Observation suggests SCCs and melanomas on the temple are particularly prone to develop lymphatic metastasis.</li>
+            <li>During healing of wounds (incisions/burns), regeneration of lymphatic capillaries across the scar occurs (similar to blood vessels).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>First-echelon nodes for face/scalp carcinomas</span><span>▾</span></div>
+        <div class="accordion-body">
+          <ul class="points">
+            <li>Superficial network of lymph nodes around top of neck:</li>
+            <ul>
+              <li>Submental (level IA)</li>
+              <li>Submandibular (level IB)</li>
+              <li>Intraparotid / Preauricular</li>
+              <li>Postauricular (mastoid)</li>
+              <li>Occipital nodes</li>
+              <li>Inconstant facial lymph nodes</li>
+            </ul>
+            <li>The first echelon is highly associated with the exact location of the cancer on the face.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- PATHOLOGY -->
+    <div id="pathology" class="section">
+      <button class="back" onclick="showMain()">← Back</button>
+      <h2 class="section-title">PATHOLOGY</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th><strong>Carcinoma Type</strong></th>
+            <th>Features (point-wise)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Basal Cell Carcinoma (BCC)</strong></td>
+            <td>
+              <ul class="points" style="margin:0; padding-left:18px;">
+                 <li>Most common skin cancer (65%)</li>
+                   <li>Arises from basal layer of epithelium</li>
+                    <li>Variety of gross and microscopic appearance patterns</li>
+                    <li>Important subtype because of higher recurrence risk</li>
+                    <li>Morpheaform/desmoplastic pattern with infiltrating pattern and high recurrence</li>
+                    <li>Microsystic BCC is histologic variant</li>
+                    <li>May have mixed BCC and SCC (basosquamous cell carcinoma)</li>
+                    <li>Melanin pigment may be seen on gross and microscopic examination</li>
+                 </ul>
+            </td>
+          </tr>
+
+          <tr>
+            <td><strong>Squamous Cell Carcinoma (SCC)</strong></td>
+            <td>
+            <ul class="points" style="margin:0; padding-left:18px;"></ul>
+                <li>Comprises 30% of skin cancers</li>
+                <li>Verrucous carcinoma is variant, occurs often on foot</li>
+                <li>Most are well differentiated</li>
+                <li>Evans and Smith identified two categories of spindle cell tumors</li>
+                <li>One composed of SCC mixed with spindle cell component</li>
+                <li>Other predominantly spindle cells</li>
+                <li>Spindle cell component similar in both groups</li>
+                <li>Mitoses, giant cells, epithelioid cells may be seen</li>
+            </ul>
+            </td>
+          </tr>
+
+          <tr>
+            <td><strong>Keratoacanthoma</strong></td>
+            <td>
+              <ul class="points" style="margin:0; padding-left:18px;">
+                <li>Benign tumor of skin resembling cystic BCC grossly</li>
+                <li>Resembles SCC or squamous papilloma microscopically</li>
+                <li>Occurs most often in exposed head and neck area</li>
+                <li>Unlikely diagnosis for lip vermillion lesion</li>
+                <li>Twice as common in men as women</li>
+                <li>Occurs most often in patients older than 40 years</li>
+                <li>May occur as early as second decade of life</li>
+                <li>Diagnosis with certainty only by biologic behavior (eventual involution)</li>
+              </ul>
+            </td>
+          </tr>
+
+          <tr>
+            <td><strong>Adnexal Carcinoma (sweat/sebaceous/hair follicle origin)</strong></td>
+            <td>
+              <ul class="points" style="margin:0; padding-left:18px;">
+                <li>Arise from epithelium of sweat glands, sebaceous glands, or hair follicles</li>
+                <li>No reliable histologic criteria to differentiate origin</li>
+                <li>Difficult to distinguish between benign and malignant carcinomas</li>
+                <li>Frequently misdiagnosed at time of first biopsy</li>
+                <li>Malignant trichilemmoma: rare variant first described in 1982</li>
+                <li>Usually presents on upper lip as undilated plaque</li>
+                <li>Tends to be slow growing and locally invasive</li>
+                <li>Microcystic adenexal carcinoma exhibits propensity for local recurrence</li>
+                <li>Associated with perineural invasion (PNI)</li>
+                <li>Lymph node metastases with PNI are rare</li>
+                <li>Role of radiation therapy in treatment undefined</li>
+              </ul>
+            </td>
+          </tr>
+
+          <tr>
+            <td><strong>Merkel Cell Carcinoma (MCC)</strong></td>
+            <td>
+              <ul class="points" style="margin:0; padding-left:18px;">
+                <li>Small cell neuroendocrine carcinoma arising in skin</li>
+                <li>Associated with polyomavirus infection</li>
+                <li>Produces neuro-specific enolase</li>
+                <li>Contains membrane-bound neurosecretory granules</li>
+                <li>Often misdiagnosed as BCC, lymphoma, adenexal carcinoma</li>
+                <li>Correct diagnosis often not obtained until extensive recurrence noted</li>
+                <li>MCC cells may associate with improved prognosis</li>
+                <li>Occurs primarily in white men between 60-80 years</li>
+                <li>Lesion often painless, raised skin nodule or mass</li>
+              </ul>
+            </td>
+          </tr>
+
+          <tr>
+            <td><strong>Melanoma</strong></td>
+            <td>
+              <ul class="points" style="margin:0; padding-left:18px;">
+                <li>Arises from melanocytes present in epidermis</li>
+                <li>Found in eye, respiratory, gastrointestinal, and genitourinary tracts</li>
+                <li>More aggressive and prone to metastasize than BCC and SCC</li>
+                <li>Likelihood of regional/distant metastases related to depth of invasion</li>
+                <li>Incidence of positive sentinel lymph node biopsies related to depth</li>
+                <li>Melanoma more aggressive with hematogenous dissemination</li>
+                <li>BCCs rarely produce metastases</li>
+                <li>Usually present as pigmented skin lesion with change in color, shape, or size</li>
+                <li>Some may arise de novo, others from previously benign nevus</li>
+              </ul>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- PATTERNS OF SPREAD -->
+    <div id="patterns" class="section">
+      <button class="back" onclick="showMain()">← Back</button>
+      <h2 class="section-title">PATTERNS OF SPREAD</h2>
+
+      <p class="note">Some lesions remain confined to the epidermis (CIS). Large in situ lesions more often on trunk; small areas of CIS common on head and neck.</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Lesion / Category</th>
+            <th>Pattern of Spread (point-wise)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Basal Cell Carcinoma (BCC) and Squamous Cell Carcinoma (SCC)</strong></td>
+            <td>
+              <ul class="points" style="margin:0; padding-left:18px;">
+                <li>Usually well differentiated with indolent growth and distinct margins</li>
+                <li>Small proportion poorly differentiated with poorly defined margins</li>
+                <li>BCC occurs more frequently around central portion of face</li>
+                <li>SCC occurs more frequently on ears, preauricular/temporal areas, scalp, neck</li>
+                <li>Lesions remain superficial and invade adjacent epidermis in circumferential pattern</li>
+                <li>Invasion of dermis usually confined to superficial (papillary) dermis</li>
+                <li>Eventually penetration of reticular dermis, subcutaneous tissues</li>
+                <li>Few skin carcinomas tend to grow beneath skin with surface showing little indication</li>
+                <li>Most early BCCs and SCCs show orderly invasion of superficial dermis</li>
+                <li>Both BCCs and SCCs invade cartilage and bone, develop PNI</li>
+                <li>BCC has low incidence of lymphatic involvement unless recurrent (0.05%)</li>
+                <li>SCC incidence of lymph node spread estimated at least 10-15%</li>
+                <li>Size and age of lesion increase potential for lymphatic spread</li>
+                <li>Basosquamous cell carcinoma acts more aggressively than BCC</li>
+                <li>Metapypical BCC intermediate between BCC and SCC regarding recurrence and metastases</li>
+                <li>Spindle	cell	tumors	of	the	skin	have	a	gross	appearance	and	growth	pattern similar	to SCCs</li>
+              </ul>
+            </td>
+          </tr>
+
+          <tr>
+            <td><strong>Carcinoma of Sweat Gland</strong></td>
+            <td>
+              <ul class="points" style="margin:0; padding-left:18px;">
+                <li>Occurs with equal frequency in males and females</li>
+                <li>Grows 1 to 2 cm in short time</li>
+                <li>May occur even in early adulthood</li>
+                <li>Generally subcutaneous nodular mass (solitary or multiple)</li>
+                <li>Head and neck lesions may be ulcerated</li>
+                <li>Growth rate varies from indolent to rapid</li>
+                <li>May present for several years with little change then suddenly enlarge</li>
+                <li>Frequent regional and distant metastases development</li>
+                <li>Scalp lesions most likely to develop metastases to regional lymph nodes</li>
+                <li>Recurrence after excision is frequent</li>
+                <li>Often multiple recurrences reported</li>
+                <li>Little information on RT response</li>
+                <li>Often insufficiently radiosensitive particularly with excision</li>
+              </ul>
+            </td>
+          </tr>
+
+          <tr>
+            <td><strong>Sebaceous Gland Carcinoma</strong></td>
+            <td>
+              <ul class="points" style="margin:0; padding-left:18px;">
+                <li>Rare, occurs most often on eyelids</li>
+                <li>Predominantly on upper lid in elderly women</li>
+                <li>Lower lid and canaliculi are sites of origin</li>
+                <li>May occur on head, neck and other body sites</li>
+                <li>Often indolent in growth; may be locally aggressive</li>
+                <li>May develop regional and distant metastases</li>
+                <li>Local recurrence common after excision</li>
+                <li>Lesions often have significant deep and lateral spread</li>
+                <li>Metastasis to regional lymph nodes reported in about 20% of cases</li>
+                <li>Small percentage of patients develop distant metastases</li>
+                <li>Inadequate treatment often occurs due to incorrect histologic diagnosis</li>
+              </ul>
+            </td>
+          </tr>
+
+          <tr>
+            <td><strong>Keratoacanthoma</strong></td>
+            <td>
+              <ul class="points" style="margin:0; padding-left:18px;">
+                <li>lesion starts as Firm, Round skin nodule</li>
+                <li>Predominantly affects elderly people</li>
+                <li>As	the	lesion	matures, the center becomes separate and can be removed, revealing a small crater</li>
+               </ul>
+            </td>
+          </tr>
+
+          <tr>
+            <td><strong>Basal cell Nevus syndrome </strong></td>
+            <td>
+              <ul class="points" style="margin:0; padding-left:18px;">
+                <li> The basal cell	nevus syndrome(aka	Gorlin	syndrome) is an	autosomal dominant disorder	with a high	level of penetrance	but	a variable clinical picture</li>
+                <li>The clinical syndrome may be composed of: </li>
+                <li>Multiple BCCs (differing only in their tendency	to	develop	at	an	early age and on unexposed skin areas)</li>
+                <li>Jaw	cysts</li>
+                <li>Palmar or plantar pits</li>
+                <li>Skeletal abnormalities (short fingers, hypertelorism)</li>
+                <li>Ectopic	calcification</li>
+                <li>Eye	muscle	palsies</li>
+                <li>Hamartomas</li>
+                <li>Epidermal cysts</li>
+                <li> The age at	onset is frequently	in the second or third	decade	of	life, and a	family history is often	positive for the disorder</li>
+               </ul>
+            </td>
+          </tr>
+
+          <tr>
+            <td><strong>Lymphatics</strong></td>
+            <td>
+              <ul class="points" style="margin:0; padding-left:18px;">
+                <li>The	overall	risk of	lymphatic metastases is	estimated to be	10%	to 15% for cutaneous SCC of	the	skin</li>
+                <li>The	risk increases with the	size of	the	lesion,	depth of the penetration, histologic grade, and	recurrence.</li>
+                <li>The	risk	of	lymph	node metastases	from	previously	untreated	BCCs	is	less than 1% and	is	not	related	to	size, depth	of penetration,	or	histologic	subtype </li>
+               </ul>
+            </td>
+          </tr>
+
+        </tbody>
+      </table>
+    </div>
+
+    <!-- CLINICAL PICTURE -->
+    <div id="clinical" class="section">
+      <button class="back" onclick="showMain()">← Back</button>
+      <h2 class="section-title">CLINICAL PICTURE</h2>
+
+      <div class="two-col">
+        <div class="card" style="background:#fff; padding:14px; border:1px solid var(--border); border-radius:10px;">
+          <h3 style="margin:0 0 8px; color:var(--accent); font-size:16px;">Presenting Symptoms</h3>
+          <ul class="points">
+            <li>Common history: slowly enlarging growth on or just beneath the skin surface.</li>
+            <li>Often a history of a sore that will not completely heal.</li>
+            <li>Bleeding or pain are unusual until the lesion becomes large; even then symptoms may be relatively mild and infrequent.</li>
+            <li>Patients with PNI may complain of paresthesia, especially the sensation of worms crawling under skin (formication).</li>
+            <li>PNI usually observed with midface lesions and often involves cranial nerves V2 and/or VII.</li>
+            <li>Advanced, neglected lesions may present with bone/cartilage destruction, orbit invasion, and regional metastases; advanced lesions often produce few symptoms leading to delayed presentation.</li>
+          </ul>
+        </div>
+
+        <div class="card" style="background:#fff; padding:14px; border:1px solid var(--border); border-radius:10px;">
+          <h3 style="margin:0 0 8px; color:var(--accent); font-size:16px;">Physical Examination</h3>
+          <ul class="points">
+            <li>Document site, size, and mobility of the primary lesion.</li>
+            <li>Assess evidence of PNI and any findings suggesting involvement of underlying bone or cartilage.</li>
+            <li>Regional lymph nodes must be carefully examined even though they are not often involved.</li>
+            <li>Lymph node metastases may appear within a few months or may take years after primary lesion treatment — long follow-up is necessary.</li>
+            <li>Patients with chronic lymphocytic leukemia and concomitant skin cancer often have enlarged lymph nodes from both processes.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- DIAGNOSTIC IMAGING -->
+    <div id="imaging" class="section">
+      <button class="back" onclick="showMain()">← Back</button>
+      <h2 class="section-title">DIAGNOSTIC IMAGING</h2>
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Imaging guidance</span><span>▾</span></div>
+        <div class="accordion-body">
+          <ul class="points">
+            <li>Computed tomography (CT) and magnetic resonance imaging (MRI) are necessary only in a carefully chosen group of patients being treated for skin cancer.</li>
+            <li>CT is the primary modality for showing bone invasion and nodal metastases.</li>
+            <li>MRI is useful in determining muscular or bony invasion in large or neglected lesions and is superior to CT for demonstrating perineural invasion (PNI).</li>
+            <li>Positron emission tomography (PET) is useful to detect regional and distant metastases in patients with MCC and melanoma but should be restricted to patients who are found to be node-positive.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- SELECTION OF TREATMENT MODALITY -->
+    <div id="treatment" class="section">
+      <button class="back" onclick="showMain()">← Back</button>
+      <h2 class="section-title">SELECTION OF TREATMENT MODALITY</h2>
+
+      <p class="note">The likelihood of cure is similar after surgery or RT for early-stage BCCs and SCCs. Selection depends on function, cosmesis, age, convenience, cost, availability of RT equipment, and patient wishes. Advanced cancers often best treated with surgery ± adjuvant RT if resectable and acceptable outcome.</p>
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Basal Cell & Squamous Cell Carcinomas</span><span>▾</span></div>
+        <div class="accordion-body">
+          <ul class="points">
+            <li>Small skin cancers on "free skin" (cheek, forehead) may be easily excised with good cosmetic result — surgery is usually treatment of choice for such lesions.</li>
+            <li>Avoid RT in young patients when possible because late effects of irradiation progress gradually with time; long-term follow-up may show suboptimal cosmetic results compared with resection/reconstruction.</li>
+            <li>Resection of early-stage lesions of eyelid, external ear, or nose may result in significant cosmetic deformity — RT may be preferred.</li>
+            <li>Mohs excision with local anesthesia is suitable for small cancers when tissue preservation/cosmesis is important.</li>
+            <li>Patients with locally advanced cancers: combined RT and surgery may improve cure but may worsen cosmetic outcome; postoperative RT is given if surgery reveals high-risk features (positive margins, invasion of nerve/cartilage/bone).</li>
+          </ul>
+        </div>
+      </div>
+
+    <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Melanoma</span><span>▾</span></div>
+        <div class="accordion-body">
+          <ul class="points">
+            <li>The preferred treatment for melanoma is resection of the primary lesion with or without sentinel node biopsy.</li>
+            <li>Patients who have lesions with a depth of invasion exceeding 1 mm and clinically negative nodes should be considered for SLNB.</li>
+            <li>SLNB is also performed for lesions with depth of invasion 0.75 to 1 mm if there are high-risk features including ulceration, regression, invasion into Clark level IV or V, deep margin positive, or young age.</li>
+            <li>Completion lymph node dissection for positive sentinel nodes is controversial but remains standard of care in many practices. Fine needle aspiration should be performed on any grossly positive regional nodes followed by lymph node dissection.</li>
+            <li>Patients with desmoplastic melanoma are usually suitable for surgery alone unless there is extensive PNI associated with a lesion near a named nerve, in which case postoperative RT is considered.</li>
+            <li>Postoperative RT is also employed to treat the primary site when there are in-transit metastases and the margins are equivocal. Adjuvant postoperative RT is often employed for positive regional nodes.</li>
+            <li>Patients at high risk for regional lymph node metastases and unable to undergo SLNB and/or elective node dissection should be considered for elective nodal irradiation of the first-echelon lymphatics.</li>
+            <li>One dose-fractionation schedule (MD Anderson hypofractionation) consists of 3,000 cGy in 5 fractions over 2.5 weeks with reduction off the spinal cord and/or CNS at 2,400 cGy. Alternatively, conventional fractionation (5,000 to 6,000 cGy in 200 cGy fractions) may be employed if late effects and suboptimal cosmesis are a concern.</li>
+            <li>Definitive RT using orthovoltage RT or electrons may be employed for elderly patients with lentigo maligna or lentigo malignant melanoma where excision is not feasible because of cosmesis, function, or medical comorbidities. Dose fractionation schedules are the same as those described for postoperative RT.</li>
+          </ul>
+        </div>
+    </div>
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Merkel Cell Carcinoma (MCC)</span><span>▾</span></div>
+        <div class="accordion-body">
+          <ul class="points">
+            <li>The preferred treatment for MCC is resection of the primary tumor with wide surgical margins (2 to 3 cm minimum) and sentinel node biopsy with completion lymph node dissection or primary dissection of any clinically positive regional nodes.</li>
+            <li>Bias is to treat both the primary site and regional lymphatics with postoperative RT. The dose fractionation schedule is the same as that employed for SCC.</li>
+            <li>The role of adjuvant chemotherapy is ill defined. Patients who should be considered for adjuvant chemotherapy are those with positive nodes and/or satellite lesions. Drugs employed are often those used for small cell carcinomas and include etoposide and cisplatin.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Regional Lymph Nodes</span><span>▾</span></div>
+        <div class="accordion-body">
+          <ul class="points">
+            <li>Patients with SCC and BCC with incidental perineural invasion (PNI) have better outcomes after Mohs surgery and postoperative RT compared with RT following non-Mohs resection.</li>
+            <li>Patients with lesions associated with clinical PNI with gross tumor extending to sites that render complete resection unlikely are treated with RT alone.</li>
+            <li>Subtotal resection does not enhance cure and only increases morbidity.</li>
+            <li>Postoperative RT added after surgery when pathologic exam shows high risk for local recurrence: close/positive margins, invasion of nerve/cartilage/bone.</li>
+            <li>For BCCs of nose, eyelid, ear or lesions with immediate access to major nerve trunks, retreatment when margins positive is usually immediate.</li>
+            <li>Patients with BCC or SCC and focal incidental PNI involving a small nerve trunk &lt;0.1 mm and widely negative margins may be observed; otherwise consider postoperative RT, particularly for SCC.</li>
+            <li>Usual policy for positive margins from SCC is immediate retreatment by re-excision, RT, or both — evidence shows reduced risk of metastasis and death with this approach.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- MANAGEMENT (NEW) -->
+    <div id="management" class="section">
+      <button class="back" onclick="showMain()">← Back</button>
+      <h2 class="section-title"> GENERAL MANAGEMENT PROTOCOL</h2>
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Radiation Therapy Alone</span><span>▾</span></div>
+        <div class="accordion-body">
+          <ul class="points">
+            <li>Small skin cancers located on "free skin", such as the cheek or forehead, may be easily excised and reconstructed with a good cosmetic result and minimal inconvenience; therefore, surgery is usually the treatment of choice for such lesions.</li>
+            <li>It is also desirable to avoid RT in young patients because the late effects of irradiation progress gradually with time and, with very long-term follow-up, may be associated with a suboptimal cosmetic result compared with resection and reconstruction.</li>
+            <li>In contrast, resection of an early-stage skin cancer of the eyelid, external ear, or nose may result in a significant cosmetic deformity and necessitate complex reconstruction that compares unfavorably with RT.</li>
+            <li>This is particularly relevant in older patients who have a limited life expectancy and who are at higher risk for a perioperative complication if the lesion is large and general anesthesia is required.</li>
+            <li>In contrast, small cancers suitable for Mohs excision with local anesthesia are well treated with this technique.</li>
+            <li>Patients with locally advanced skin cancers present a difficult problem because, although the likelihood of cure may be better with combined RT and surgery in some situations, the cosmetic result is sometimes unacceptable.</li>
+            <li>Patients receive postoperative RT if surgery is indicated and feasible. If surgery is not feasible, the patient is managed with RT alone.</li>
+            <li>Although it might seem that the risk of bone and/or cartilage necrosis would be high after RT for a skin cancer invading these structures, the observed risk of complications is relatively low.</li>
+            <li>Exceptions are advanced cancers of the scalp and those overlying the anterior aspect of the tibia where there is little tissue between the skin surface and the bone. Following definitive RT, bone exposure is likely and may progress to an osteoradionecrosis (ORN) requiring surgical intervention.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Adjuvant Radiation Therapy</span><span>▾</span></div>
+        <div class="accordion-body">
+          <ul class="points">
+            <li>Postoperative RT is added after surgery if pathologic examination of the surgical specimen reveals findings indicative of a high risk for local recurrence, such as close or positive margins and/or invasion of nerve, cartilage, or bone.</li>
+            <li>A significant proportion of patients with positive margins after resection of an early-stage skin cancer may never develop a local recurrence.</li>
+            <li>Postoperative RT may be withheld if the lesion is a BCC, the primary site is located on the free skin, the patient is reliable and will return for close follow-up, and if salvage treatment would have a high likelihood of eradicating recurrent tumor with a good cosmetic result.</li>
+            <li>BCCs of the nose, eyelid, or ear and lesions that would have immediate access to major nerve trunks are usually retreated immediately when resection margins are positive.</li>
+            <li>The risk of recurrence is probably greater than for lesions of the free skin, and the consequences of recurrence may be significant. Observation is particularly attractive for the elderly patient in poor medical condition who may not live to experience a local recurrence.</li>
+            <li>Metatypical BCCs behave more aggressively than BCCs, and those with positive margins after surgery should be re-excised and/or treated with postoperative RT.</li>
+            <li>Patients with focal incidental PNI involving a small nerve trunk (&lt;0.1 mm) and widely negative margins may be safely observed; otherwise, patients with incidental PNI should be considered for postoperative RT, particularly if the lesion is SCC.</li>
+            <li>The usual policy for patients with positive margins from SCC is immediate retreatment by either re-excision, RT, or both, depending on the situation — evidence indicates this leads to reduced risk of metastasis and reduced likelihood of death from cancer.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Management of Regional Lymph Node Metastases</span><span>▾</span></div>
+        <div class="accordion-body">
+          <ul class="points">
+            <li>Carcinoma of the skin metastatic to the parotid lymph nodes is managed as a high-grade parotid neoplasm, usually with superficial or total parotidectomy followed by postoperative RT.</li>
+            <li>If only one node is involved and there is no extracapsular extension, it may be safe to withhold RT. However, if the tumor recurs in the parotid area after parotidectomy, the likelihood of salvage is remote.</li>
+            <li>It has been practice to use combined treatment in all patients. If the parotid lymph node metastasis is fixed and thought to be incompletely resectable, the patient is treated with high-dose preoperative RT (6,000 to 7,000 cGy) followed by parotidectomy.</li>
+            <li>RT alone is used only in patients who are inoperable because of tumor extent or poor medical condition.</li>
+            <li>Patients who have positive parotid nodes and clinically negative cervical nodes may undergo a parotidectomy withholding the neck dissection followed by postoperative RT to the parotid and the neck with a high likelihood of local–regional control.</li>
+            <li>Cervical lymph node metastases are managed just as they would be for other carcinomas of the head and neck. Neck dissection alone is adequate treatment if only one node is involved and there is no extracapsular extension.</li>
+            <li>If two or more nodes contain tumor or if extracapsular extension is noted, neck dissection is followed by postoperative RT.</li>
+          </ul>
+        </div>
+      </div>
+
+
+      <h2 class="section-title" style="margin-top:18px;">TREATMENT OF MELANOMA</h2>
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Treatment Algorithm</span><span>▾</span></div>
+        <div class="accordion-body">
+          <table class="table-sm">
+            <thead>
+              <tr><th>Primary site management</th><th>cN0 nodal management</th><th>Clinically occult, pN+, nodal management</th><th>Clinically detected, cN+, nodal management</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  Surgical resection, wide local excision +/− adjuvant RT to primary site (see factors for adjuvant RT to primary site below)
+                </td>
+                <td>
+                  <strong>TO:</strong> Stage IB (T1b): Discuss and consider SLNB, (SLNB not required.)<br>
+                  <strong>Stage IB (T2a) or II:</strong> Discuss and offer SLNB<br>
+                  <strong>Stage IIB/IIC:</strong> SLNB. Consider adjuvant systemic agent (Luke et al. Lancet 2022)
+                </td>
+                <td>
+                  Clinically occult/detected nodes by SLNB no longer need CLND per MSLT-2 and DeCOG-SLT. Can consider adjuvant systemic agent
+                </td>
+                <td>
+                  Consider neoadjuvant + adjuvant systemic agent versus upfront complete therapeutic lymph node dissection (Patel et al. NEJM 2023). Consider adjuvant radiotherapy to the nodal basin for patients at high risk of regional relapse (see factors for adjuvant RT to nodal site below).
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Radiation Treatment Technique</span><span>▾</span></div>
+        <div class="accordion-body">
+          <ul class="points">
+            <li><strong>SIM: Primary:</strong> Radiopaque wire to outline scar and/or treatment field. If using electrons, patient positioning is important to allow for en face beam arrangement. Consider lateral penumbra when shaping field to determine PTV.</li>
+
+            <li><strong>Dose:</strong> Postoperative 30 Gy in 6 Gy/fx, given twice weekly over 2–2.5 weeks (Dmax 30 Gy with goal coverage of D90% [27 Gy]). Alternative TROG regimen: 48 Gy in 2.4 Gy/fx for 20 fractions vs conventional 60 Gy in 30 fx (hypofractionation preferred).</li>
+
+            <li><strong>Target: Primary:</strong> Primary site/scar + 1.5–2 cm margin = CTV</li>
+
+            <li>
+              <strong>Factors for Adjuvant RT to Primary Site</strong>
+              <table class="table-sm" style="width:100%; margin-top:8px;">
+                <thead><tr><th>Only one factor needed</th></tr></thead>
+                <tbody>
+                  <tr><td>Pure desmoplastic melanoma (>90% melanoma with desmoplastic features)</td></tr>
+                  <tr><td>Isolated locally recurrent disease</td></tr>
+                  <tr><td>Micro- or macro-satellitosis</td></tr>
+                </tbody>
+              </table>
+
+              <table class="table-sm" style="width:100%; margin-top:8px;">
+                <thead><tr><th>Two factors needed</th></tr></thead>
+                <tbody>
+                  <tr><td>Breslow thickness ≥4 mm</td></tr>
+                  <tr><td>Head and neck location</td></tr>
+                  <tr><td>Ulceration</td></tr>
+                  <tr><td>PNI in head and neck primary or nonhead and neck primary with PNI of large caliber (≥0.1 mm) or named nerves</td></tr>
+                </tbody>
+              </table>
+            </li>
+
+            <li>
+              <strong>Factors for Adjuvant RT to Nodal Site: For cN+ Patients</strong>
+              <table class="table-sm" style="width:100%; margin-top:8px;">
+                <thead><tr><th>Location / Indication</th><th>Lymphedema Risk</th></tr></thead>
+                <tbody>
+                  <tr><td>Cervical location (any 1 indication): ECE, ≥2 cm, ≥2 LNs positive</td><td>10%</td></tr>
+                  <tr><td>Axillary location (any 1 indication): ECE, ≥3 cm, ≥4 LNs positive</td><td>15%</td></tr>
+                  <tr><td>Groin location</td><td>30%</td></tr>
+                </tbody>
+              </table>
+
+              <p class="note">BMI &lt;25 kg/m² (any 2 indications): ECE, ≥3 cm, ≥4 LNs positive. BMI ≥25 kg/m²: Increases threshold to treat. Discuss systemic therapy options, RT complications may outweigh regional control benefits in this anatomic location.</p>
+            </li>
+
+            <li><strong>Nodal:</strong> Involved nodal region if high-risk features. Do not electively treat LNs.</li>
+            <li><strong>Head and neck:</strong> Involved level plus neighboring levels with additional levels as per risk and degree of nodal evaluation. (High facial/scalp primary include pre/postauricular [superficial] parotid.)</li>
+            <li><strong>Axilla:</strong> Ipsilateral levels I–III. Unless bulky or high disease, do not electively include supraclavicular field. Either 3D or VMAT planning (avoid shoulder/AC joint).</li>
+            <li><strong>Groin:</strong> Need 2 or more high-risk factors to consider treating groin, with higher threshold at higher BMIs. Do not electively cover pelvic nodes.</li>
+
+            <li><strong>Technique:</strong> Generally VMAT/IMRT. Primary: Bolus needed for primary tumor site treatment. Electrons dosed to Dmax. Normalize to ≥100% to prevent hot spots &gt;30 Gy. Consider skin collimation when appropriate. May use 3D and VMAT treatment as appropriate. For head and neck primaries with need for skin collimation and electrons: draw/wire field and cut out field on mask. If near air gap (ie ear), consider TX-151 bolus (aka "Super Stuff Bolus").</li>
+
+            <li><strong>IGRT:</strong> Daily kV +/- CBCT for hypofractionated schedule. MD verifies IGRT prior to first fraction. If electrons, see set up on table prior to first fraction to verify setup.</li>
+
+            <li><strong>Planning directive:</strong> For 30 Gy in 5 fractions: evaluate the 24 Gy line on all axial slices. 24 Gy line should be off any critical structure (brain, eye, brachial plexus, spinal cord, bowel). Evaluate 27 Gy isodose line for target coverage, as opposed to the 30 Gy line. For 48 Gy in 20 fractions regimen: Max dose to brain and spinal cord &lt;40 Gy.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Surgery</span><span>▾</span></div>
+        <div class="accordion-body">
+          <ul class="points">
+            <li><strong>Primary:</strong> Wide local excision with goal of negative margin. Adequate margin is determined by depth of primary.</li>
+            
+              <table class="table-sm" style="width:100%; margin-top:8px;">
+                <thead><tr><th>Primary Tumor Depth</th><th>Margin Recommended</th></tr></thead>
+                <tbody>
+                  <tr><td>In situ</td><td>0.5–1 cm</td></tr>
+                  <tr><td>&lt;1.0 mm</td><td>1 cm</td></tr>
+                  <tr><td>1.01–2.0 mm</td><td>1–2 cm</td></tr>
+                  <tr><td>&gt;2.0 mm</td><td>2 cm</td></tr>
+                </tbody>
+              </table>
+
+            <li><strong>Nodes:</strong></li>
+            <ul>
+              <li><strong>cN0:</strong> +/- Sentinel lymph node biopsy. SLNB should be done prior to WLE as to not alter the drainage to the sentinel basin.</li>
+              <li><strong>cN+:</strong> Involved/regional nodal basin dissection. For certain head and neck primaries, this will involve superficial parotidectomy. If neoadjuvant systemic therapy is planned, surgeon should place clips in pathologically confirmed nodes prior to starting systemic therapy.</li>
+            </ul>
+          </ul>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Systemic Therapy</span><span>▾</span></div>
+        <div class="accordion-body">
+          <ul class="points">
+            <li><strong>Stage II:</strong> Pembrolizumab for pathologically staged IIB or IIC, with a discussion about benefit versus toxicity.</li>
+            <li><strong>Stage III with occult LNs:</strong> Anti–PD1 immunotherapy (per Checkmate-248 and Keynote-54) or BRAF/MEK–directed targeted therapy for patients with BRAF V600–activating mutation (per COMBI-AD). Can consider omission for patients with low-risk disease (single SLN + &lt;1 mm).</li>
+            <li><strong>Stage III with gross nodes:</strong> Neoadjuvant + adjuvant therapy with anti-PD1 immunotherapy (vs BRAF/MEK-directed targeted therapy for BRAF-activated melanoma).</li>
+          </ul>
+        </div>
+      </div>  
+
+      <h2 class="section-title" style="margin-top:24px;">TREATMENT OF NON-MELANOMA SKIN CANCER</h2>
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Treatment Algorithm</span><span>▾</span></div>
+        <div class="accordion-body">
+          <p class="note">Definitive RT is recommended for nonsurgical candidates and clinical instances where skin cancer is located in cosmetically sensitive areas or where surgery might result in a functional deficit—guidelines released by ASTRO (Porceddu et al. IJROBP 2020).</p>
+          <table class="table-sm">
+            <thead><tr><th>Scenario</th><th>Recommended management</th></tr></thead>
+            <tbody>
+              <tr><td>T1/T2 operable</td><td>Surgical resection (WLE, Mohs, or electrodesiccation for low risk)</td></tr>
+              <tr><td>T1/T2 inoperable</td><td>Definitive RT</td></tr>
+              <tr><td>cN0 but risk</td><td>Elective dissection</td></tr>
+              <tr><td>&gt;15% (e.g., G3, PNI)</td><td>Elective RT </td></tr>
+              <tr><td>cN+ or pN+</td><td>Therapeutic dissection followed by postoperative RT to the nodal bed (unless only 1 LNN, &lt;3 cm without ECE)</td></tr>
+              <tr><td>Postoperative</td><td>RT for high risk, SCC T3/T4, recurrent disease, or close/positive margins. May be supplemented by chemotherapy in select patients.</td></tr>
+              <tr><td>M1</td><td>Chemotherapy, clinical trial, or best supportive care</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Radiation Treatment Technique</span><span>▾</span></div>
+        <div class="accordion-body">
+          <ul class="points">
+            <li><strong>SIM:</strong> CT simulation-based treatment planning is recommended for IMRT, history of adjacent RT, or in anticipation of future retreatment. Clinical setup reasonable for orthovoltage, fixed geometry electronic brachytherapy, and palliation. Wire CTV. Skin collimation for field size &lt;4 cm or for protection of adjacent uninvolved sensitive structures. Bolus to bring dose to surface.</li>
+
+            <li><strong>Dose — Definitive RT:</strong></li>
+            <ul>
+              <li>For most lesions and optimal cosmesis: 66 Gy/33 fx (2 Gy/fx) or 55 Gy/20 fx (2.75 Gy/fx) delivered daily; 44 Gy/10 fx (4.4 Gy/fx) delivered 4 times a week.</li>
+              <li>For &lt;2 cm lesions or palliation of large lesions: 50 Gy/15 fx (3.3 Gy/fx); 40 Gy/10 fx (4 Gy/fx); 35 Gy/5 fx (7 Gy/fx) delivered daily.</li>
+              <li>Skin surface brachytherapy: 40 Gy/8 fx (5 Gy/fx); 44 Gy/10 fx (4.4 Gy/fx) delivered twice or 3 times per week, at least 48 hours apart.</li>
+            </ul>
+
+            <li><strong>Adjuvant RT to primary site:</strong></li>
+            <ul>
+              <li>60 Gy/30 fx (2 Gy/fx) or 50 Gy/20 fx (2.5 Gy/fx) delivered daily.</li>
+              <li>Consider boost to 66 Gy/33 fx if positive margins.</li>
+            </ul>
+
+            <li><strong>Adjuvant RT to regional nodes:</strong>
+              <ul>
+                <li>66 Gy (2 Gy/fx) for ECE or gross residual adenopathy.</li>
+                <li>60 Gy (2 Gy/fx) for no ECE/no residual adenopathy to the involved neck.</li>
+                <li>50 Gy (2 Gy/fx) to the undissected neck.</li>
+              </ul>
+            </li>
+
+            <li><strong>Target — Definitive RT:</strong> CTV = Primary tumor with 0.5– to 2-cm margin. CTV margin varies based on tumor histology, risk factors, location, and mode of therapy.</li>
+
+            <li><strong>Adjuvant RT to primary site:</strong></li>
+            <ul>
+              <li>CTV = Primary tumor bed with 1– to 2-cm margin +/- ipsilateral parotid and neck nodes, +/- trigeminal or facial nerve pathways.</li>
+              <li>CTV boost = Primary tumor bed with 0.5– to 1-cm margin.</li>
+            </ul>
+
+            <li><strong>Technique:</strong> Electron beam therapy, orthovoltage, brachytherapy, and IMRT in special circumstances (eg large CTV along scalp convexity, neurotropic spread along CN).</li>
+
+            <li><strong>Planning directive (for conventional fractionation):</strong> Electron beam doses are prescribed to 90% of Dmax. Orthovoltage x-ray doses are specified at Dmax (skin surface). For normal tissue tolerance, refer to Head and Neck planning directives.</li>
+          </ul>
+        </div>
+      </div>
+
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Surgery</span><span>▾</span></div>
+        <div class="accordion-body">
+          <ul class="points">
+            <li><strong>Wide local excision (WLE):</strong> Removal of healthy skin; results in a larger wound.</li>
+            <li><strong>Mohs micrographic surgery:</strong> Specialized technique allowing precise microscopic control of margins using tangential frozen section histology.</li>
+            <li><strong>Curettage and electrodesiccation (C&E):</strong> Commonly performed for low-risk BCC and SCC by scraping off lesion with a curette followed by cauterization. Not recommended for high-risk NMSC.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Systemic Therapy</span><span>▾</span></div>
+        <div class="accordion-body">
+          <ul class="points">
+            <li><strong>Vismodegib (Erivedge) and sonidegib (Odomzo):</strong> Inhibitors of the sonic hedgehog pathway and FDA approved for adult patients with advanced BCC. Common side effects: GI upset, muscle spasms, fatigue, alopecia, and dysgeusia.</li>
+            <li><strong>Topical 5FU (Efudex):</strong> Approved for treatment of actinic keratosis (AK) and superficial BCC.</li>
+            <li><strong>Concurrent chemoradiation:</strong> Platinum agents can be considered for patients with high-risk features on a case-to-case basis.</li>
+            <li><strong>Neoadjuvant cemiplimab:</strong> Can be considered for stage II–IV SCC (Gross, NEJM 2022).</li>
+          </ul>
+        </div>
+      </div>  
+
+    <h2 class="section-title" style="margin-top:24px;">TREATMENT OF MERKEL CELL CARCINOMA</h2>
+
+<div class="accordion">
+  <div class="accordion-header" onclick="toggleAcc(this)"><span>Treatment Algorithm</span><span>▾</span></div>
+  <div class="accordion-body">
+    <table class="table-sm" style="width:100%;">
+      <thead><tr><th>Primary site</th><th>cN0 nodal management</th><th>cN+ nodal management</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Surgical resection, wide local excision, or Mohs +/− adjuvant RT to primary site*</td>
+          <td>
+            SLNB for staging<br>
+            If SLN positive → clinical trial, multidisciplinary discussion. RT to nodal basin (can consider CLND Lee, Ann Surg Oncol 2019; Perez, Ann Surg Oncol 2019).<br>
+            Discuss anti–PD1 therapy (Becker, presented at ESMO 2022)
+          </td>
+          <td>
+            Surgical resection consisting of WLE with nodal dissection +/− adjuvant RT to primary site/nodal basin. Discuss anti–PD1 therapy (can consider neoadjuvant) (Checkmate 358, Topalian, JCO 2020)
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="note" style="margin-top:8px;">* Consider observation following WLE if small tumor (&lt;1 cm), without LVSI, and no history of immunosuppression.</p>
+
+    <h4 style="margin-top:10px;">Factors for Adjuvant RT to Primary Site</h4>
+    <table class="table-sm" style="width:100%;">
+      <thead><tr><th>Factors</th></tr></thead>
+      <tbody>
+        <tr><td>Positive or close margin</td></tr>
+        <tr><td>LVSI</td></tr>
+        <tr><td>Consider for tumors &gt;1 cm</td></tr>
+        <tr><td>Immunocompromised patient</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="accordion">
+  <div class="accordion-header" onclick="toggleAcc(this)"><span>Radiation Treatment Technique</span><span>▾</span></div>
+  <div class="accordion-body">
+    <ul class="points">
+      <li><strong>SIM:</strong> Depending on anatomic location. Bolus is necessary to ensure that superficial dose is adequate for the skin primary. Wire scar or field. For head and neck location: Aquaplast mask, wire scar or primary site, draw field, and cut out field on mask if using electrons. Consider skin collimation. If near the ear, consider the use of TX-151 bolus.</li>
+
+      <li><strong>Dose — Primary:</strong>
+        <ul>
+          <li>Tumor &gt; 2 cm, R0 resection → 50–56 Gy at 2 Gy/fx</li>
+          <li>R1 resection → 56–60 Gy at 2 Gy/fx</li>
+          <li>R2 resection or unresected disease → 60–66 Gy at 2 Gy/fx</li>
+        </ul>
+      </li>
+
+      <li><strong>Nodal Basin:</strong>
+        <ul>
+          <li>cN0, no nodal evaluation → 46–50 Gy</li>
+          <li>cN0, SLNB negative → no RT (unless potential for false-negative SLNB due to anatomic, operator, or histologic failure)</li>
+          <li>cN0, SLNB positive, no formal dissection → 50 Gy</li>
+          <li>cN+, no dissection → systemic therapy, then consider 50–60 Gy</li>
+          <li>cN+, formal dissection with multiple LNs and/or ECE → 50–56 Gy</li>
+        </ul>
+      </li>
+
+      <li><strong>Target:</strong>
+        <ul>
+          <li><strong>Primary:</strong> Primary site/scar + 4-cm margin for CTV; when planning electrons, consider penumbra and need to expand edges of field another 7–10 mm to cover the target.</li>
+          <li><strong>Lymph nodes:</strong> Involved/sentinel nodal basins.</li>
+        </ul>
+      </li>
+
+      <li><strong>Technique:</strong> Consider electrons to get adequate dose to the surface for RT to the primary. Consider skin collimation and bolus. Photons may be needed for deep primary tumors and for regional RT.</li>
+
+      <li><strong>IGRT:</strong> Related to modality used and site of the body. Typically weekly kV for 3D plans.</li>
+
+      <li><strong>Planning directive:</strong> Standard dose constraints for 2 Gy/fx for ROIs nearby.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="accordion">
+  <div class="accordion-header" onclick="toggleAcc(this)"><span>Surgery</span><span>▾</span></div>
+  <div class="accordion-body">
+    <ul class="points">
+      <li><strong>Primary:</strong> Wide local excision with a goal of negative margin when feasible (1- to 2-cm margins). Mohs surgery is an acceptable alternative for smaller lesions. Balance with morbidity of surgery. Avoid complex procedures that would lead to a delay in RT.</li>
+      <li><strong>cN0:</strong> Sentinel lymph node biopsy. SLNB must be done prior to WLE so as to not alter the drainage to the sentinel basin. If SLNB is +, consider completion dissection or RT for cN0.</li>
+      <li><strong>cLN+:</strong> Nodal basin dissection.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="accordion">
+  <div class="accordion-header" onclick="toggleAcc(this)"><span>Systemic Therapy</span><span>▾</span></div>
+  <div class="accordion-body">
+    <ul class="points">
+      <li>No randomized data with survival benefit, impressive response rates have been seen with immunotherapy (Nghiem NEJM 2016; D'Angelo J Immunother Cancer 2021; Kim, Lancet 2022).</li>
+      <li>Immunotherapy considered first line for advanced disease.</li>
+      <li>Platinum + etoposide can be used — induces response but has poor durability (Nghiem Future Oncol 2017).</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+
+    <!-- AJCC 2018 TNM & STAGING -->
+    <div id="tnm" class="section">
+      <button class="back" onclick="showMain()">← Back</button>
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>AJCC 2018 TNM CLASSIFICATION (Clinical & Pathological) of MERKEL CELL CARCINOMA</span><span>▾</span></div>
+        <div class="accordion-body">
+
+      <h3 style="color:var(--accent); margin-top:8px;">Definition of Primary Tumor (T)</h3>
+      <table>
+        <thead>
+          <tr><th>T Category</th><th>T Criteria</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>TX</td><td>Primary tumor cannot be assessed (e.g., curetted)</td></tr>
+          <tr><td>T0</td><td>No evidence of primary tumor</td></tr>
+          <tr><td>Tis</td><td>In situ primary tumor</td></tr>
+          <tr><td>T1</td><td>Maximum clinical tumor diameter &le; 2 cm</td></tr>
+          <tr><td>T2</td><td>Maximum clinical tumor diameter &gt; 2 cm but &le; 5 cm</td></tr>
+          <tr><td>T3</td><td>Maximum clinical tumor diameter &gt; 5 cm</td></tr>
+          <tr><td>T4</td><td>Primary tumor invades fascia, muscle, cartilage, or bone</td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="color:var(--accent); margin-top:8px;">Clinical N Category (N)</h3>
+      <table>
+        <thead><tr><th>N Category</th><th>N Criteria (Clinical)</th></tr></thead>
+        <tbody>
+          <tr><td>NX</td><td>Regional lymph nodes cannot be clinically assessed (e.g., previously removed)</td></tr>
+          <tr><td>N0</td><td>No regional lymph node metastasis detected on clinical and/or radiologic exam</td></tr>
+          <tr><td>N1</td><td>Metastasis in regional lymph node(s)</td></tr>
+          <tr><td>N2</td><td>In-transit metastasis (discontinuous from primary tumor; located between primary tumor and draining regional nodal basin, or distal to the primary tumor) without lymph node metastasis</td></tr>
+          <tr><td>N3</td><td>In-transit metastasis (discontinuous from primary tumor; located between primary tumor and draining regional nodal basin, or distal to the primary tumor) with lymph node metastasis</td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="color:var(--accent); margin-top:8px;">Pathological N (pN)</h3>
+      <table>
+        <thead><tr><th>pN Category</th><th>pN Criteria (Pathological)</th></tr></thead>
+        <tbody>
+          <tr><td>pNX</td><td>Regional lymph nodes cannot be assessed (e.g., previously removed or not removed for pathologic evaluation)</td></tr>
+          <tr><td>pN0</td><td>No regional lymph node metastasis detected on pathologic evaluation</td></tr>
+          <tr><td>pN1</td><td>Metastasis in regional lymph node(s)</td></tr>
+          <tr><td>pN1a(sn)</td><td>Clinically occult regional lymph node metastasis identified only by sentinel lymph node biopsy</td></tr>
+          <tr><td>pN1a</td><td>Clinically occult regional lymph node metastasis following lymph node dissection</td></tr>
+          <tr><td>pN1b</td><td>Clinically and/or radiologically detected regional lymph node metastasis, microscopically confirmed</td></tr>
+          <tr><td>pN2</td><td>In-transit metastasis (discontinuous) located between primary tumor and draining regional nodal basin, or distal to primary tumor, without lymph node metastasis</td></tr>
+          <tr><td>pN3</td><td>In-transit metastasis (discontinuous) located between primary tumor and draining regional nodal basin, or distal to primary tumor, with lymph node metastasis</td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="color:var(--accent); margin-top:8px;">Clinical M (Distant Metastasis)</h3>
+      <table>
+        <thead><tr><th>M Category</th><th>M Criteria (Clinical)</th></tr></thead>
+        <tbody>
+          <tr><td>M0</td><td>No distant metastasis detected on clinical and/or radiologic examination</td></tr>
+          <tr><td>M1</td><td>Distant metastasis detected on clinical and/or radiologic examination</td></tr>
+          <tr><td>M1a</td><td>Metastasis to distant skin, distant subcutaneous tissue, or distant lymph node(s)</td></tr>
+          <tr><td>M1b</td><td>Metastasis to lung</td></tr>
+          <tr><td>M1c</td><td>Metastasis to all other visceral sites</td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="color:var(--accent); margin-top:8px;">Pathological M</h3>
+      <table>
+        <thead><tr><th>pM Category</th><th>pM Criteria</th></tr></thead>
+        <tbody>
+          <tr><td>M0</td><td>No distant metastasis detected on clinical and/or radiologic examination</td></tr>
+          <tr><td>pM1</td><td>Distant metastasis microscopically confirmed</td></tr>
+          <tr><td>pM1a</td><td>Metastasis to distant skin, distant subcutaneous tissue, or distant lymph node(s), microscopically confirmed</td></tr>
+          <tr><td>pM1b</td><td>Metastasis to lung, microscopically confirmed</td></tr>
+          <tr><td>pM1c</td><td>Metastasis to all other distant sites, microscopically confirmed</td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="color:var(--accent); margin-top:8px;">AJCC Prognostic Stage Groups — Clinical (cTNM)</h3>
+      <table>
+        <thead><tr><th>When T is…</th><th>And N is…</th><th>And M is…</th><th>Then the stage group is…</th></tr></thead>
+        <tbody>
+          <tr><td>Tis</td><td>N0</td><td>M0</td><td>0</td></tr>
+          <tr><td>T1</td><td>N0</td><td>M0</td><td>I</td></tr>
+          <tr><td>T2–3</td><td>N0</td><td>M0</td><td>IIA</td></tr>
+          <tr><td>T4</td><td>N0</td><td>M0</td><td>IIB</td></tr>
+          <tr><td>T0–4</td><td>N1–3</td><td>M0</td><td>III</td></tr>
+          <tr><td>T0–4</td><td>Any N</td><td>M1</td><td>IV</td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="color:var(--accent); margin-top:8px;">AJCC Prognostic Stage Groups - Pathological (pTNM)</h3>
+      <table>
+        <thead><tr><th>When T is…</th><th>And N is…</th><th>And M is…</th><th>Then the stage group is…</th></tr></thead>
+        <tbody>
+          <tr><td>Tis</td><td>N0</td><td>M0</td><td>0</td></tr>
+          <tr><td>T1</td><td>N0</td><td>M0</td><td>I</td></tr>
+          <tr><td>T2–3</td><td>N0</td><td>M0</td><td>IIA</td></tr>
+          <tr><td>T4</td><td>N0</td><td>M0</td><td>IIB</td></tr>
+          <tr><td>T0</td><td>N1a(sn) or N1a</td><td>M0</td><td>IIIA</td></tr>
+          <tr><td>T1–4</td><td>N1b–3</td><td>M0</td><td>IIIB</td></tr>
+          <tr><td>T0–4</td><td>Any N</td><td>M1</td><td>IV</td></tr>
+        </tbody>
+      </table>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>AJCC 2018 — MELANOMA TNM & STAGING</span><span>▾</span></div>
+        <div class="accordion-body">
+      
+      <h3 style="color:var(--accent); margin-top:8px;">Definition of Primary Tumor (T) — Melanoma</h3>
+      <table>
+        <thead><tr><th>T </th><th>Thickness</th><th>Ulceration status</th></tr></thead>
+        <tbody>
+          <tr><td>TX</td><td>Not applicable</td><td>Not applicable</td></tr>
+          <tr><td>T0</td><td>Not applicable</td><td>Not applicable</td></tr>
+          <tr><td>Tis</td><td>(melanoma in situ)</td><td>Not applicable</td></tr>
+          <tr><td>T1</td><td>&le;1.0 mm</td><td>Unknown or unspecified / Without ulceration / With ulceration (subdivided T1a/T1b below)</td></tr>
+          <tr><td>T1a</td><td>&le;0.8 mm</td><td>Without ulceration</td></tr>
+          <tr><td>T1b</td><td>&le;0.8 mm with ulceration OR 0.8–1.0 mm with/without ulceration</td><td>With ulceration or other high-risk</td></tr>
+          <tr><td>T2</td><td>&gt;1.0–2.0 mm</td><td>Unknown or unspecified / subdivided T2a (without ulceration) and T2b (with ulceration)</td></tr>
+          <tr><td>T2a</td><td>&gt;1.0–2.0 mm</td><td>Without ulceration</td></tr>
+          <tr><td>T2b</td><td>&gt;1.0–2.0 mm</td><td>With ulceration</td></tr>
+          <tr><td>T3</td><td>&gt;2.0–4.0 mm</td><td>Unknown or unspecified / T3a without ulceration; T3b with ulceration</td></tr>
+          <tr><td>T3a</td><td>&gt;2.0–4.0 mm</td><td>Without ulceration</td></tr>
+          <tr><td>T3b</td><td>&gt;2.0–4.0 mm</td><td>With ulceration</td></tr>
+          <tr><td>T4</td><td>&gt;4.0 mm</td><td>Unknown or unspecified / T4a without ulceration; T4b with ulceration</td></tr>
+          <tr><td>T4a</td><td>&gt;4.0 mm</td><td>Without ulceration</td></tr>
+          <tr><td>T4b</td><td>&gt;4.0 mm</td><td>With ulceration</td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="color:var(--accent); margin-top:8px;">Definition of Regional Lymph Node (N) — Melanoma </h3>
+      <p class="note">N categories depend on number of tumor-involved nodes, presence of in-transit/satellite/microsatellite metastases, and whether nodes are clinically or pathologically detected.</p>
+
+      <table>
+        <thead><tr><th>N</th><th>Summary criteria</th></tr></thead>
+        <tbody>
+          <tr><td>NX</td><td>Regional nodes not assessed (e.g., SLN biopsy not performed; nodes previously removed)</td></tr>
+          <tr><td>N0</td><td>No regional metastases detected</td></tr>
+          <tr><td>N1</td><td>One tumor-involved node or in-transit/satellite/microsatellite metastasis with no tumor-involved nodes</td></tr>
+          <tr><td>N1a</td><td>One clinically occult node (detected by SLN biopsy)</td></tr>
+          <tr><td>N1b</td><td>One clinically detected node</td></tr>
+          <tr><td>N1c</td><td>No regional lymph node disease but in-transit/satellite/microsatellite metastasis present</td></tr>
+          <tr><td>N2</td><td>Two or three tumor-involved nodes or in-transit/satellite/microsatellite metastases with one tumor-involved node</td></tr>
+          <tr><td>N2a</td><td>Two or three clinically occult nodes (detected by SLN biopsy)</td></tr>
+          <tr><td>N2b</td><td>Two or three nodes, at least one clinically detected</td></tr>
+          <tr><td>N2c</td><td>One clinically occult or clinically detected node AND in-transit/satellite/microsatellite metastasis</td></tr>
+          <tr><td>N3</td><td>Four or more tumor-involved nodes or in-transit/satellite/microsatellite metastases with two or more tumor-involved nodes, or any number of matted nodes</td></tr>
+          <tr><td>N3a</td><td>Four or more clinically occult nodes (detected by SLN biopsy)</td></tr>
+          <tr><td>N3b</td><td>Four or more nodes, at least one clinically detected, or any matted nodes</td></tr>
+          <tr><td>N3c</td><td>Two or more clinically occult or clinically detected nodes AND presence of any number of matted nodes or in-transit/satellite disease</td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="color:var(--accent); margin-top:8px;">Definition of Distant Metastasis (M) — Melanoma</h3>
+      <table>
+        <thead><tr><th>M</th><th>Anatomic site</th><th>LDH level</th></tr></thead>
+        <tbody>
+          <tr><td>M0</td><td>No evidence of distant metastasis</td><td>Not applicable</td></tr>
+          <tr><td>M1</td><td>Evidence of distant metastasis</td><td></td></tr>
+          <tr><td>M1a</td><td>Metastasis to skin, soft tissue including muscle, and/or nonregional lymph node</td><td>Not recorded or unspecified / Not elevated</td></tr>
+          <tr><td>M1b</td><td>Distant metastasis to lung with or without M1a sites</td><td>Not recorded or unspecified / Not elevated or Elevated</td></tr>
+          <tr><td>M1c</td><td>Distant metastasis to non-CNS visceral sites with or without M1a or M1b sites</td><td>Not recorded/unspecified or Elevated</td></tr>
+          <tr><td>M1d</td><td>Distant metastasis to CNS with or without M1a, M1b, or M1c sites</td><td>Normal or Elevated</td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="color:var(--accent); margin-top:8px;">AJCC Clinical Stage Groups — Melanoma (cTNM)</h3>
+      <table>
+        <thead><tr><th>When T is…</th><th>And N is…</th><th>And M is…</th><th>Then the clinical stage group is…</th></tr></thead>
+        <tbody>
+          <tr><td>Tis</td><td>N0</td><td>M0</td><td>0</td></tr>
+          <tr><td>T1a/T1b</td><td>N0</td><td>M0</td><td>IA / IB</td></tr>
+          <tr><td>T2a/T2b</td><td>N0</td><td>M0</td><td>IB / IIA</td></tr>
+          <tr><td>T3a/T3b</td><td>N0</td><td>M0</td><td>IIA / IIB</td></tr>
+          <tr><td>T4a/T4b</td><td>N0</td><td>M0</td><td>IIC / IIC</td></tr>
+          <tr><td>T0–4</td><td>N1–3</td><td>M0</td><td>III (subgroups based on T & N below)</td></tr>
+          <tr><td>Any T</td><td>Any N</td><td>M1</td><td>IV</td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="color:var(--accent); margin-top:8px;">AJCC Pathological Stage Groups — Melanoma (pTNM)</h3>
+      <table>
+        <thead><tr><th>When T is…</th><th>And N is…</th><th>And M is…</th><th>Then the pathological stage group is…</th></tr></thead>
+        <tbody>
+          <tr><td>Tis</td><td>N0</td><td>M0</td><td>0</td></tr>
+          <tr><td>T1a–T2a</td><td>N1b or N1c</td><td>M0</td><td>IIIB</td></tr>
+          <tr><td>T2b/T3a</td><td>N1a–N2b</td><td>M0</td><td>IIIB</td></tr>
+          <tr><td>T1a–T3a</td><td>N2c or N3a/b/c</td><td>M0</td><td>IIIC</td></tr>
+          <tr><td>T3b/T4a</td><td>Any N ≥ N1</td><td>M0</td><td>IIIC</td></tr>
+          <tr><td>T4b</td><td>N3a/b/c</td><td>M0</td><td>IIID</td></tr>
+          <tr><td>Any T, Tis</td><td>Any N</td><td>M1</td><td>IV</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRIALS SECTION -->
+    <div id="trials" class="section">
+      <button class="back" onclick="showMain()">← Back</button>
+      <h2 class="section-title">TRIALS</h2>
+
+       <!-- Melanoma accordion -->
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Melanoma</span><span>▾</span></div>
+        <div class="accordion-body">
+          <table>
+            <thead>
+              <tr>
+                <th>Name / Inclusion</th>
+                <th>Arms</th>
+                <th>Outcomes</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Guadagnolo et al.<br><em>Cancer 2014</em><br>Retrospective Review (RR) of 130 patients with desmoplastic melanoma</strong></td>
+                <td>Surgery alone (45%)<br>Surgery + postoperative RT (55%)</td>
+                <td>24% of surgery alone patients developed LR at 6 years, dropped to 7% with postoperative RT</td>
+                <td>Postoperative RT beneficial for desmoplastic melanoma</td>
+              </tr>
+
+              <tr>
+                <td><strong>Strom et al. <em>Cancer 2014</em><br>RR of 277 patients with desmoplastic melanoma</strong></td>
+                <td>Surgery alone (59%)<br>Surgery + postoperative RT (41%)</td>
+                <td>LR 54% in surgery alone with positive margins vs 14% with postoperative RT</td>
+                <td>Postoperative RT beneficial for desmoplastic melanoma in most cases<br>Consider omitting postoperative RT if negative margins, depth less than or equal to 4mm, no PNI, non H&N location </td>
+              </tr>
+
+
+             <tr>
+                <td><strong>TROG 02.01,</strong><br><em>Burmeister et al. Lancet Oncol 2012 and Henderson et al. Lancet Oncol 2015</em><br>250 patients with cN+ s/p LND. Randomized</td>
+                <td>Lymph node dissection alone<br> Lymph node dissection + adj RT (depending on location/risk factors, see above table)</td>
+                <td>RT decreased LN recurrence by ~50%<br>No impact on RFS or OS<br>Gr 3-4 toxicities after RT in H&N, axilla, and groin were 8%, 21%, and 29%</td>
+                <td>Postoperative RT for high-risk LN involvement decreases local recurrence, no impact on OS<br>Trial conducted prior to modern systemic therapy/immunotherapy</td>
+              </tr>
+
+              <tr>
+                <td><strong>Guadagnolo et al. Lancet Oncol 2009</strong><br>Review</td>
+                <td>Review of melanoma patients who received RT</td>
+                <td>Improved LC with PORT<br>Risk of complications differ with anatomic location</td>
+                <td>Prior to modern systemic therapy<br>Additional details about fields and planning</td>
+              </tr>
+
+              <tr>
+                <td><strong>MSLT-II,</strong><br><em>Faries et al. NEJM 2017</em><br>1934 patients with +SLNB. Randomized</td>
+                <td>Completion LND vs Observation</td>
+                <td>Improved regional control with CLND (3 y 92% vs 77%)<br>No change in melanoma-specific survival (3-y 86% vs 86%)</td>
+                <td>CLND improves local control but not melanoma-specific survival after positive SLNB</td>
+              </tr>
+
+              <tr>
+                <td><strong>DeCOG-SLT</strong><br><em>Leiter et al. Lancet Oncol 2016</em><br>483 patients with +SLNB for micrometastases. Randomized</td>
+                <td>Completion LND vs Observation</td>
+                <td>DSS 75% with CLND and 77% with observation at 3 years</td>
+                <td>CLND does not improve DSS for melanoma in patients with micrometastases found on SLNB</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Non-melanoma accordion -->
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Non-Melanoma</span><span>▾</span></div>
+        <div class="accordion-body">
+          <table>
+            <thead>
+              <tr><th>Name / Inclusion</th><th>Arms</th><th>Outcomes</th><th>Notes</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Veness et al. Laryngoscope, 2005</strong><br>Retrospective Review (RR) of 167 patients with SCC with nodal involvement</td>
+                <td>Surgery only (13%)<br>Surgery with adjuvant RT (87%)</td>
+                <td>Decreased locoregional recurrence w/ PORT (20% vs 43%)<br>Improved 5-y DSS with PORT (73% vs 54%)</td>
+                <td>Improved LRR and DSS with adjuvant RT for locally advanced SCC</td>
+              </tr>
+
+              <tr>
+                <td><strong>Herman et al. Eur Arch Otorhinolaryngol 2016</strong><br>RR of 107 patients with SCC metastatic to parotid LNs, cN0 cervical nodes</td>
+                <td>Elective neck dissection + RT (42 patients)<br>RT alone (65 patients)</td>
+                <td>Local regional control the same between the two arms (1 recurrence in each arm)</td>
+                <td>PORT (50-60 Gy) to a cN0 neck is a suitable alternative to a neck dissection</td>
+              </tr>
+
+              <tr>
+                <td><strong>TROG 05.01,</strong><br><em>Porceddu et al. JCO 2018</em><br>310 patients with high-risk SCC. Randomized</td>
+                <td>PORT (60–66 Gy) alone<br>PORT (60–66 Gy) + concurrent carboplatin</td>
+                <td>LRC was similar for both at 5 years (83% for chemoRT, 87% for RT alone)<br>No difference in OS or DFS</td>
+                <td>No benefit of adding carboplatin to PORT for high-risk SCC</td>
+              </tr>
+
+              <tr>
+                <td><strong>Van Hezewijk et al. Radiother Oncol 2010</strong></td>
+                <td></td>
+                <td></td>
+                <td>Electron beam hypofractionation is safe and effective for NMSC (RR of 434 nonmelanomatous skin cancers)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Merkel cell accordion -->
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAcc(this)"><span>Merkel Cell</span><span>▾</span></div>
+        <div class="accordion-body">
+          <table>
+            <thead><tr><th>Name / Inclusion</th><th>Arms</th><th>Outcomes</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><strong>Strom et al. Ann Surg Oncol 2016</strong><br>RR of 171 patients with merkel cell</td>
+                <td>All patients treated for merkel cell carcinoma with definitive local therapy who had a surgical lymph node assessment</td>
+                <td>Improved 3-y LC (91% vs 77%), DFS (57% vs 30%), and OS (73% vs 66%) with PORT<br>DSS improved in node-positive patients (76% vs 48%) but not node negative (90% vs 81%)</td>
+                <td>Improved disease control and OS with the addition of RT</td>
+              </tr>
+
+              <tr>
+                <td><strong>Bishop et al. Head Neck 2015</strong><br>RR of 106 patients with merkel cell</td>
+                <td>Most patients were postoperative, 92% with cN0 disease received regional nodal RT to 46 Gy</td>
+                <td>5-y LRC, DSS, OS were 96%, 76%, and 58%, respectively<br>5% with long-term grade 3 toxicity</td>
+                <td>Postoperative RT to primary and nodal basins well-tolerated</td>
+              </tr>
+
+              <tr>
+                <td><strong>Lee et al. Ann Surg Oncol 2018</strong> RR of 163 patients with merkel cell + SLND</td>
+                <td>CLND (n = 137) VS RT (n=26) </td>
+                <td>No significant difference in DSS (71% CLND vs 64% RT), NRFS (76% vs 91%) or DFS (52% vs 61%) at 5 years</td>
+                <td>RT to the nodal basin has similar outcomes to CLND for those with +SLNB<br>RR of 163 patients with merkel cell with +SLNB; RT (n = 26) in DSS (71% CLND vs 64% RT), NRFS (76% vs 91%) or DFS (52% vs 61%) at 5 years</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+  
+    <!-- FOOTER -->
+    <footer class="footer">
+        
+            <p><strong>FOR FURTHER DETAILS CONTACT:</strong></p>
+    <a href="https://www.linkedin.com/in/dr-revanth-m-khandke-17342b104" target="_blank" class="contact-link">
+      <svg class="linkedin-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path>
+      </svg>
+      Dr Revanth M Khandke
+    </a> 
+    </footer>
+  </div>
+
+  <script>
+    function showSection(id){
+      document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      document.getElementById('mainNav').style.display = 'none';
+      window.scrollTo({top:0,behavior:'smooth'});
+    }
+    function showMain(){
+      document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+      document.getElementById('mainNav').style.display = 'grid';
+      window.scrollTo({top:0,behavior:'smooth'});
+    }
+    function toggleAcc(el){
+      const parent = el.parentElement;
+      parent.classList.toggle('open');
+      const body = parent.querySelector('.accordion-body');
+      if(parent.classList.contains('open')) body.style.display = 'block';
+      else body.style.display = 'none';
+    }
+    // Initialize: collapse all accordion bodies
+    document.addEventListener('DOMContentLoaded', function(){
+      document.querySelectorAll('.accordion .accordion-body').forEach(b=>b.style.display='none');
+    });
+  </script>
+</body>
+</html>
